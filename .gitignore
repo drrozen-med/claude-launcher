@@ -1,0 +1,10 @@
+# Credentials - NEVER commit actual API keys
+.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~

@@ -1,0 +1,10 @@
+[
+  {
+    "session_id": "8eeea512-2d70-4d5e-86b0-89b84a374164",
+    "transcript_path": "/Users/urirozen_m4/.claude/projects/-Users-urirozen-m4-projects-NurseBridge-prep/8eeea512-2d70-4d5e-86b0-89b84a374164.jsonl",
+    "cwd": "/Users/urirozen_m4/projects/NurseBridge-prep/Uri-and-Dror-common-repo-toolkit/tools/claude-launcher",
+    "permission_mode": "bypassPermissions",
+    "hook_event_name": "Stop",
+    "stop_hook_active": false
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "session_id": "8eeea512-2d70-4d5e-86b0-89b84a374164",
+    "transcript_path": "/Users/urirozen_m4/.claude/projects/-Users-urirozen-m4-projects-NurseBridge-prep/8eeea512-2d70-4d5e-86b0-89b84a374164.jsonl",
+    "cwd": "/Users/urirozen_m4/projects/NurseBridge-prep/Uri-and-Dror-common-repo-toolkit/tools/claude-launcher",
+    "permission_mode": "bypassPermissions",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "cd /Users/urirozen_m4/projects/NurseBridge-prep/Uri-and-Dror-common-repo-toolkit/tools/claude-launcher && cat .gitignore && echo -e \"\\n--- Checking for .env symlink ---\" && if [ -L .env ]; then echo \"\u26a0\ufe0f  Symlink still exists\"; elif [ -f .env ]; then echo \"\u26a0\ufe0f  Regular .env file exists (contains secrets?)\"; else echo \"\u2705 No .env file - safe to share\"; fi",
+      "description": "Final security check before sharing"
+    },
+    "tool_response": {
+      "stdout": "# Credentials - NEVER commit actual API keys\n.env\n\n# OS-generated files\n.DS_Store\nThumbs.db\n\n# Backup files\n*.bak\n*~\n\n--- Checking for .env symlink ---\n\u2705 No .env file - safe to share",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    },
+    "tool_use_id": "call_76d39d2c0a7f4f51a73327db"
+  }
+]
